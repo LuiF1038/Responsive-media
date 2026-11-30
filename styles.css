@@ -1,0 +1,46 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+}
+
+/* 1. Make the image fluid */
+img {
+    max-width: 200%;
+    height: auto;
+
+/* 2. Make the embedded video fluid with a 16:9 widescreen ratio */
+iframe {
+    width: 100%;
+    aspect-ratio: 16/9;
+}
+
+/* 3. Desktop / Laptop Layout */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;/* Two equal columns */
+  gap: 24px;
+}
+
+/* 4. Mobile Media Query (Screens 768px wide or smaller) */
+@media (max-width:768px; ) {
+
+  .navbar {
+    flex-direction: column; /* Stack title and nav links */
+  }
+
+  .content-grid {
+   grid-template-columns: 1fr;/* Switch to 1 column */
+  }
+
+}
